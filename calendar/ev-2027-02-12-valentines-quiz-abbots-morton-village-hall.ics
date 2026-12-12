@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-02-12-valentines-quiz-abbots-morton-village-hall@harvingtonvill
+ age.org.uk
+DTSTAMP:20261212T144219Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Valentine's quiz — Abbots Morton Village Hall
+LOCATION:Abbots Morton Village Hall
+DESCRIPTION:The village hall's first Valentine's quiz: plenty of notice to 
+ swot up on all things romantic. Time to be confirmed.\n\nThe Harvington We
+ bsite: https://harvingtonvillage.org.uk/events/2027-02-12-valentines-quiz-
+ abbots-morton-village-hall/
+URL:https://harvingtonvillage.org.uk/events/2027-02-12-valentines-quiz-abbo
+ ts-morton-village-hall/
+END:VEVENT
+END:VCALENDAR

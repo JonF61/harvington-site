@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-02-13-love-harvington-harvington-village-hall@harvingtonvillage
+ .org.uk
+DTSTAMP:20261212T144219Z
+DTSTART:20270213T100000
+DTEND:20270213T120000
+SUMMARY:Love Harvington — Harvington Village Hall
+LOCATION:Harvington Village Hall
+DESCRIPTION:A free social morning with coffee and cake\, 10am to noon\, for
+  everyone who loves living in Harvington. Local groups and small businesse
+ s can show what they offer\, and newcomers to the village are especially w
+ elcome. To ask about space\, email St James's Events.\n\nEmail St James's 
+ Events: mailto:eventssjch@outlook.com\n\nThe Harvington Website: https://h
+ arvingtonvillage.org.uk/events/2027-02-13-love-harvington-harvington-villa
+ ge-hall/
+URL:https://harvingtonvillage.org.uk/events/2027-02-13-love-harvington-harv
+ ington-village-hall/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-02-28-messy-church-harvington@harvingtonvillage.org.uk
+DTSTAMP:20261212T144219Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Messy Church — Harvington
+LOCATION:Harvington
+DESCRIPTION:Save the date: Messy Church meets again on Sunday 28 February. 
+ More details to follow.\n\nThe Harvington Website: https://harvingtonvilla
+ ge.org.uk/events/2027-02-28-messy-church-harvington/
+URL:https://harvingtonvillage.org.uk/events/2027-02-28-messy-church-harving
+ ton/
+END:VEVENT
+END:VCALENDAR

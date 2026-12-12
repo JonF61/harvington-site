@@ -1,0 +1,147 @@
+{
+ "generated": "2026-12-12",
+ "events": [
+  {
+   "date": "2026-12-06",
+   "end": "2026-12-24",
+   "title": "Handbell ringing for the Air Ambulance — St James' Harvington Handbell Ringers",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-06-handbell-ringing-for-the-air-ambulance-st-james-harvington-handbell-ringers"
+  },
+  {
+   "date": "2026-12-12",
+   "end": "",
+   "title": "Carols in the Club — The Lenches Club",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-12-carols-in-the-club-the-lenches-club"
+  },
+  {
+   "date": "2026-12-12",
+   "end": "",
+   "title": "St James's Christmas Fair — Harvington Village Hall",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-12-st-jamess-christmas-fair-harvington-village-hall"
+  },
+  {
+   "date": "2026-12-13",
+   "end": "",
+   "title": "Cash Bingo — The Lenches Club",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-13-cash-bingo-the-lenches-club"
+  },
+  {
+   "date": "2026-12-13",
+   "end": "",
+   "title": "Children's Christmas Party — The Vale Golf & Country Club",
+   "village": "Bishampton",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-13-childrens-christmas-party-the-vale-golf-and-country-club"
+  },
+  {
+   "date": "2026-12-13",
+   "end": "",
+   "title": "St Egwin's Carol Service — St Egwin's Church, Norton",
+   "village": "Norton",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-13-st-egwins-carol-service-st-egwins-church-norton"
+  },
+  {
+   "date": "2026-12-16",
+   "end": "",
+   "title": "Carols on the Green — Rous Lench",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-16-carols-on-the-green-rous-lench"
+  },
+  {
+   "date": "2026-12-19",
+   "end": "",
+   "title": "Carol singing round the Christmas tree — Abbots Morton",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-19-carol-singing-round-the-christmas-tree-abbots-morton"
+  },
+  {
+   "date": "2026-12-19",
+   "end": "",
+   "title": "Christmas coffee morning — St Egwin's, Norton",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-19-christmas-coffee-morning-st-egwin-s-norton"
+  },
+  {
+   "date": "2026-12-19",
+   "end": "",
+   "title": "Glo-Quiz — The Lenches Club",
+   "village": "Lenches",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-19-glo-quiz-the-lenches-club"
+  },
+  {
+   "date": "2026-12-20",
+   "end": "",
+   "title": "Carol and gift service — St Peter's, Abbots Morton",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-20-carol-and-gift-service-st-peter-s-abbots-morton"
+  },
+  {
+   "date": "2026-12-21",
+   "end": "",
+   "title": "Carols with Avonbank Brass Band — The Lenches Club",
+   "village": "Lenches",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-21-carols-with-avonbank-brass-band-the-lenches-club"
+  },
+  {
+   "date": "2026-12-23",
+   "end": "",
+   "title": "Christmas Prize Bingo — The Lenches Club",
+   "village": "Lenches",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2026-12-23-christmas-prize-bingo-the-lenches-club"
+  },
+  {
+   "date": "2027-01-05",
+   "end": "",
+   "title": "Community coffee morning — Abbots Morton Village Hall",
+   "village": "",
+   "url": "https://harvingtonvillage.org.uk/events/#ev-2027-01-05-community-coffee-morning-abbots-morton-village-hall"
+  }
+ ],
+ "roads": [
+  {
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "title": "Hipton Hill, Lenchwick",
+   "village": "Lenchwick",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  },
+  {
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "title": "Openreach works in St James Close — Harvington",
+   "village": "Harvington",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  },
+  {
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "title": "Temporary lights on Abbots Salford Road — Harvington",
+   "village": "Harvington",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  },
+  {
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "title": "Temporary lights on Evesham Road — Inkberrow",
+   "village": "Inkberrow",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  },
+  {
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "title": "Temporary lights on Gooms Hill — Abbots Morton",
+   "village": "Abbots Morton",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  },
+  {
+   "start": "2026-12-15",
+   "end": "2026-12-17",
+   "title": "Badgers Hill closed — Sheriffs Lench",
+   "village": "Sheriffs Lench",
+   "url": "https://thelenches.org.uk/living-here/roads/"
+  }
+ ]
+}

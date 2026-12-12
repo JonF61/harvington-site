@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-20-carol-and-gift-service-st-peter-s-abbots-morton@harvingto
+ nvillage.org.uk
+DTSTAMP:20261212T144219Z
+DTSTART:20261220T110000
+DTEND:20261220T120000
+SUMMARY:Carol and gift service — St Peter's\, Abbots Morton
+LOCATION:St Peter's\, Abbots Morton
+DESCRIPTION:A carol and gift service at St Peter's Church at 11am\; all are
+  welcome. Bring a gift for someone less fortunate\, wrapped and labelled w
+ ith an age and suggested gender\, or unwrapped: the gifts go to Caring Han
+ ds in the Vale. A tub for food gifts for Caring Hands stays in the church 
+ through the Christmas season.\n\nThe Harvington Website: https://harvingto
+ nvillage.org.uk/events/2026-12-20-carol-and-gift-service-st-peter-s-abbots
+ -morton/
+URL:https://harvingtonvillage.org.uk/events/2026-12-20-carol-and-gift-servi
+ ce-st-peter-s-abbots-morton/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-01-24-messy-church-harvington-village-hall@harvingtonvillage.or
+ g.uk
+DTSTAMP:20261212T144219Z
+DTSTART:20270124T153000
+DTEND:20270124T183000
+SUMMARY:Messy Church — Harvington Village Hall
+LOCATION:Harvington Village Hall
+DESCRIPTION:Ready\, steady\, go! An afternoon of crafts\, story and song\, 
+ 3.30pm to 6.30pm\, finishing with a full two-course meal\, all completely 
+ free. All ages welcome.\n\nThe Harvington Website: https://harvingtonvilla
+ ge.org.uk/events/2027-01-24-messy-church-harvington-village-hall/
+URL:https://harvingtonvillage.org.uk/events/2027-01-24-messy-church-harving
+ ton-village-hall/
+END:VEVENT
+END:VCALENDAR

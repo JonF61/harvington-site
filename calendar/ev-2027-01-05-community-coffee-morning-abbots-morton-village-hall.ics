@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-01-05-community-coffee-morning-abbots-morton-village-hall@harvi
+ ngtonvillage.org.uk
+DTSTAMP:20261212T144219Z
+DTSTART:20270105T100000
+DTEND:20270105T120000
+SUMMARY:Community coffee morning — Abbots Morton Village Hall
+LOCATION:Abbots Morton Village Hall
+DESCRIPTION:The first coffee morning of 2027: drop in any time between 10am
+  and noon for a free coffee\, a chat and Hilary's Cake of the Month. Held 
+ on the first Tuesday of every month.\n\nThe Harvington Website: https://ha
+ rvingtonvillage.org.uk/events/2027-01-05-community-coffee-morning-abbots-m
+ orton-village-hall/
+URL:https://harvingtonvillage.org.uk/events/2027-01-05-community-coffee-mor
+ ning-abbots-morton-village-hall/
+END:VEVENT
+END:VCALENDAR

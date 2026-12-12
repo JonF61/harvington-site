@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2027-01-30-quingo-st-jamess-church-harvington@harvingtonvillage.org.
+ uk
+DTSTAMP:20261212T144219Z
+DTSTART:20270130T160000
+DTEND:20270130T170000
+SUMMARY:Quingo — St James's Church\, Harvington
+LOCATION:St James's Church\, Harvington
+DESCRIPTION:A quiz and bingo afternoon for all the family from 4pm. Bring y
+ our own food and drink.\n\nEmail St James's Events: mailto:eventssjch@outl
+ ook.com\n\nThe Harvington Website: https://harvingtonvillage.org.uk/events
+ /2027-01-30-quingo-st-jamess-church-harvington/
+URL:https://harvingtonvillage.org.uk/events/2027-01-30-quingo-st-jamess-chu
+ rch-harvington/
+END:VEVENT
+END:VCALENDAR

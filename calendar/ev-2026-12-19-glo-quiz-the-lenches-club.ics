@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-19-glo-quiz-the-lenches-club@harvingtonvillage.org.uk
+DTSTAMP:20261212T144219Z
+DTSTART:20261219T200000
+DTEND:20261219T230000
+SUMMARY:Glo-Quiz — The Lenches Club
+LOCATION:The Lenches Club
+DESCRIPTION:A glow-themed quiz night at The Lenches Club on Saturday 19 Dec
+ ember\, from 8pm to 11pm. For details\, email the club.\n\nEmail The Lench
+ es Club: mailto:lenchesclubmail@gmail.com\n\nThe Harvington Website: https
+ ://harvingtonvillage.org.uk/events/2026-12-19-glo-quiz-the-lenches-club/
+URL:https://harvingtonvillage.org.uk/events/2026-12-19-glo-quiz-the-lenches
+ -club/
+END:VEVENT
+END:VCALENDAR
