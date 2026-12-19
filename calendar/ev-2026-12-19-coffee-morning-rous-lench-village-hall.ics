@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-19-coffee-morning-rous-lench-village-hall@harvingtonvillage.
+ org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261219T100000
+DTEND:20261219T120000
+SUMMARY:Coffee Morning — Rous Lench Village Hall
+LOCATION:Rous Lench Village Hall
+DESCRIPTION:Coffee morning in the bar at Rous Lench Village Hall on Saturda
+ y 19 December\, 10am to 12pm. It runs at the same time as the children's C
+ hristmas activity morning.\n\nEmail Tracy: mailto:tawnyinamapletree@gmail.
+ com\n\nThe Harvington Website: https://harvingtonvillage.org.uk/events/202
+ 6-12-19-coffee-morning-rous-lench-village-hall/
+URL:https://harvingtonvillage.org.uk/events/2026-12-19-coffee-morning-rous-
+ lench-village-hall/
+END:VEVENT
+END:VCALENDAR

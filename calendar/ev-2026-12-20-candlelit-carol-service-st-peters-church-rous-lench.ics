@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-20-candlelit-carol-service-st-peters-church-rous-lench@harvi
+ ngtonvillage.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261220T183000
+DTEND:20261220T193000
+SUMMARY:Candlelit Carol Service — St Peter's Church\, Rous Lench
+LOCATION:St Peter's Church\, Rous Lench
+DESCRIPTION:Candlelit carol service at St Peter's Church\, Rous Lench\, on 
+ Sunday 20 December at 6.30pm. Wrap up warm.\n\nEmail Tracy: mailto:tawnyin
+ amapletree@gmail.com\n\nThe Harvington Website: https://harvingtonvillage.
+ org.uk/events/2026-12-20-candlelit-carol-service-st-peters-church-rous-len
+ ch/
+URL:https://harvingtonvillage.org.uk/events/2026-12-20-candlelit-carol-serv
+ ice-st-peters-church-rous-lench/
+END:VEVENT
+END:VCALENDAR

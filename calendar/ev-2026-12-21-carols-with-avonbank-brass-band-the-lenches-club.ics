@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-21-carols-with-avonbank-brass-band-the-lenches-club@harvingt
+ onvillage.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261221T190000
+DTEND:20261221T220000
+SUMMARY:Carols with Avonbank Brass Band — The Lenches Club
+LOCATION:The Lenches Club
+DESCRIPTION:Avonbank Brass Band returns to The Lenches Club on Monday 21 De
+ cember from 7pm to 10pm to play Christmas carols\, with song sheets for an
+ yone who wants to sing along. Entry is free and includes a mince pie and a
+  small mulled wine on arrival. Donations to the band are welcome.\n\nEmail
+  Rhona: mailto:rhona.cresswell@yahoo.co.uk\n\nThe Harvington Website: http
+ s://harvingtonvillage.org.uk/events/2026-12-21-carols-with-avonbank-brass-
+ band-the-lenches-club/
+URL:https://harvingtonvillage.org.uk/events/2026-12-21-carols-with-avonbank
+ -brass-band-the-lenches-club/
+END:VEVENT
+END:VCALENDAR

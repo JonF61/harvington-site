@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-19-childrens-christmas-activity-morning-rous-lench-village-h
+ all@harvingtonvillage.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261219T100000
+DTEND:20261219T113000
+SUMMARY:Children's Christmas Activity Morning — Rous Lench Village Hall
+LOCATION:Rous Lench Village Hall
+DESCRIPTION:Christmas games and crafts for children at Rous Lench Village H
+ all on Saturday 19 December\, 10am to 11.30am. £1 per child\, and parents
+  stay with them. Please email Tracy with numbers. Parents can buy hot drin
+ ks at the coffee morning in the bar.\n\nNumbers: email Tracy: mailto:tawny
+ inamapletree@gmail.com\n\nThe Harvington Website: https://harvingtonvillag
+ e.org.uk/events/2026-12-19-childrens-christmas-activity-morning-rous-lench
+ -village-hall/
+URL:https://harvingtonvillage.org.uk/events/2026-12-19-childrens-christmas-
+ activity-morning-rous-lench-village-hall/
+END:VEVENT
+END:VCALENDAR

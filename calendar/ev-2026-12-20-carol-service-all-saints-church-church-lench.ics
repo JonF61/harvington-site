@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-20-carol-service-all-saints-church-church-lench@harvingtonvi
+ llage.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261220T183000
+DTEND:20261220T193000
+SUMMARY:Carol Service — All Saints Church\, Church Lench
+LOCATION:All Saints Church\, Church Lench
+DESCRIPTION:A carol service at 6.30pm\, with warm mulled wine served from 6
+ pm. Everyone welcome.\n\nThe Harvington Website: https://harvingtonvillage
+ .org.uk/events/2026-12-20-carol-service-all-saints-church-church-lench/
+URL:https://harvingtonvillage.org.uk/events/2026-12-20-carol-service-all-sa
+ ints-church-church-lench/
+END:VEVENT
+END:VCALENDAR

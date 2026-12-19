@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-24-christmas-services-arch-benefice-churches@harvingtonvilla
+ ge.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas services — ARCH Benefice churches
+LOCATION:ARCH Benefice churches
+DESCRIPTION:🌟 Christmas Eve\, for families: bring the children to see th
+ e crib and sing their favourite carols. 3pm at All Saints\, Church Lench\,
+  or 6pm at St James\, Harvington.\n\n🕯️ By candlelight: Candlelight M
+ ass at St Peter's\, Abbots Morton at 9pm\, then Midnight Mass at 11.30pm a
+ t St Egwin's\, Norton and St James\, Harvington\, to welcome Christmas in.
+ \n\n🔔 Christmas morning: Christmas Communion at 10am in Norton and Harv
+ ington\, and at 11am in Church Lench\, back in time for the turkey.\n\nEve
+ ryone is welcome\, whether you come every week or once a year.\n\nAll chur
+ ch services: https://thelenches.org.uk/churches/\n\nThe Harvington Website
+ : https://harvingtonvillage.org.uk/events/2026-12-24-christmas-services-ar
+ ch-benefice-churches/
+URL:https://harvingtonvillage.org.uk/events/2026-12-24-christmas-services-a
+ rch-benefice-churches/
+END:VEVENT
+END:VCALENDAR

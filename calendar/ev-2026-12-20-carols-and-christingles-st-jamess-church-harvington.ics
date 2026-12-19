@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-20-carols-and-christingles-st-jamess-church-harvington@harvi
+ ngtonvillage.org.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261220T160000
+DTEND:20261220T170000
+SUMMARY:Carols and Christingles — St James's Church\, Harvington
+LOCATION:St James's Church\, Harvington
+DESCRIPTION:A festive service for children at 4pm\, with carols and Christi
+ ngles\, followed by hot chocolate and mince pies.\n\nThe Harvington Websit
+ e: https://harvingtonvillage.org.uk/events/2026-12-20-carols-and-christing
+ les-st-jamess-church-harvington/
+URL:https://harvingtonvillage.org.uk/events/2026-12-20-carols-and-christing
+ les-st-jamess-church-harvington/
+END:VEVENT
+END:VCALENDAR

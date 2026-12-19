@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-31-new-years-eve-party-the-lenches-club@harvingtonvillage.or
+ g.uk
+DTSTAMP:20261219T045750Z
+DTSTART:20261231T193000
+DTEND:20261231T203000
+SUMMARY:New Year's Eve party — The Lenches Club
+LOCATION:The Lenches Club
+DESCRIPTION:No tickets needed: a DJ plays from 7.30pm until midnight\, and 
+ you're welcome to bring your own food.\n\nThe Lenches Club events: https:/
+ /thelenchesclub.co.uk/events\n\nThe Harvington Website: https://harvington
+ village.org.uk/events/2026-12-31-new-years-eve-party-the-lenches-club/
+URL:https://harvingtonvillage.org.uk/events/2026-12-31-new-years-eve-party-
+ the-lenches-club/
+END:VEVENT
+END:VCALENDAR
