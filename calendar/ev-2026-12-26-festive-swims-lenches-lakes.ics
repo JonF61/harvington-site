@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-26-festive-swims-lenches-lakes@harvingtonvillage.org.uk
+DTSTAMP:20261226T061916Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:Festive swims — Lenches Lakes
+LOCATION:Lenches Lakes
+DESCRIPTION:Open water swimming sessions over the holiday: Boxing Day (Satu
+ rday 26 December) and Sunday 27 December\, 8am to 11.30am\; Tuesday 29 Dec
+ ember\, 9.30am to 11am\; and New Year's Eve (Thursday 31 December)\, 8am t
+ o 11am.\n\nOpen water swimming at Lenches Lakes: https://lencheslakes.co.u
+ k/activities-at-lenches-lakes/open-water-swimming-at-lenches-lakes/\n\nThe
+  Harvington Website: https://harvingtonvillage.org.uk/events/2026-12-26-fe
+ stive-swims-lenches-lakes/
+URL:https://harvingtonvillage.org.uk/events/2026-12-26-festive-swims-lenche
+ s-lakes/
+END:VEVENT
+END:VCALENDAR

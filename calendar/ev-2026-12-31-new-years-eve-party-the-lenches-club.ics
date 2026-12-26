@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Harvington Website//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-2026-12-31-new-years-eve-party-the-lenches-club@harvingtonvillage.or
+ g.uk
+DTSTAMP:20261226T061916Z
+DTSTART:20261231T170000
+DTEND:20270101T000000
+SUMMARY:New Year's Eve party — The Lenches Club
+LOCATION:The Lenches Club
+DESCRIPTION:See in 2027 at The Lenches Club. Open from 5pm\, with a disco f
+ rom 7pm until midnight. Free entry\; bring your own food and nibbles.\n\nT
+ he Lenches Club events: https://thelenchesclub.co.uk/events\n\nThe Harving
+ ton Website: https://harvingtonvillage.org.uk/events/2026-12-31-new-years-
+ eve-party-the-lenches-club/
+URL:https://harvingtonvillage.org.uk/events/2026-12-31-new-years-eve-party-
+ the-lenches-club/
+END:VEVENT
+END:VCALENDAR
